@@ -2,7 +2,7 @@ import contextlib
 from typing import List, Literal, Optional
 
 import discord
-from redbot.cogs.downloader.installable import InstalledModule
+from redbot.cogs.downloader.converters import InstalledModule
 from redbot.core import commands
 from redbot.core.bot import Red
 from redbot.core.utils.chat_formatting import humanize_list
